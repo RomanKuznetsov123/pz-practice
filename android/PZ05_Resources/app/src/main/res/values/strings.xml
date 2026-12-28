@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ResourcesApp</string>
+    <string name="message">Hello Android!</string>
+    <string name="header_hello">Привет, Android!</string>
+    <string name="welcome_message">Добро пожаловать, %1$s! Текущее время: %2$d:%3$d</string>
+</resources>

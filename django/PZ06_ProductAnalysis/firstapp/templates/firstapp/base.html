@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Анализ{% endblock title %}</title>
+</head>
+<body>
+<h1>{% block header %}{% endblock header %}</h1>
+<p>
+    <a href="/">Главная</a> |
+    <a href="/products/">Анализ продуктов</a> |
+    <a href="/decisions/">Мои решения</a> |
+    <a href="/mockup/">Макет приложения</a> |
+    <a href="/tools/">Инструменты</a>
+</p>
+<hr>
+{% block content %}{% endblock content %}
+</body>
+</html>

@@ -1,0 +1,24 @@
+{% extends "firstapp/base.html" %}
+{% block title %}Анализ продуктов{% endblock title %}
+{% block header %}Сравнительная таблица программных продуктов{% endblock header %}
+{% block content %}
+<table border="1" cellpadding="5">
+    <tr>
+        <th>№</th>
+        <th>Продукт</th>
+        <th>Назначение</th>
+        <th>Достоинства</th>
+        <th>Недостатки</th>
+    </tr>
+    <tr><td>1</td><td>Django</td><td>Создание веб-сайтов на Python</td><td>Много готовых функций, безопасность</td><td>Сложно для новичка</td></tr>
+    <tr><td>2</td><td>PyCharm</td><td>Среда разработки на Python</td><td>Удобный редактор, отладчик</td><td>Требует много памяти</td></tr>
+    <tr><td>3</td><td>Visual Studio Code</td><td>Редактор кода</td><td>Лёгкий, много расширений</td><td>Настройка вручную</td></tr>
+    <tr><td>4</td><td>WordPress</td><td>Создание сайтов без кода</td><td>Быстрый запуск, много шаблонов</td><td>Много плагинов, медленная загрузка</td></tr>
+    <tr><td>5</td><td>Node.js</td><td>Серверный JavaScript</td><td>Быстрая работа, один язык на сервере и клиенте</td><td>Сложная asynchronous-логика</td></tr>
+    <tr><td>6</td><td>React</td><td>Библиотека интерфейсов</td><td>Быстрое обновление страниц</td><td>Нужно знать JavaScript и сборку</td></tr>
+    <tr><td>7</td><td>Bootstrap</td><td>Готовая вёрстка</td><td>Адаптивность, простые классы</td><td>Одинаковые сайты</td></tr>
+    <tr><td>8</td><td>PostgreSQL</td><td>База данных</td><td>Надёжность, много возможностей</td><td>Требует администрирования</td></tr>
+    <tr><td>9</td><td>SQLite</td><td>Простая база данных</td><td>Не требует установки</td><td>Плохо подходит для больших нагрузок</td></tr>
+    <tr><td>10</td><td>Git</td><td>Хранение версий кода</td><td>История изменений</td><td>Нужно учить команды</td></tr>
+</table>
+{% endblock content %}

@@ -1,0 +1,14 @@
+{% extends "firstapp/base.html" %}
+{% block title %}Поля форм{% endblock title %}
+{% block header %}Изучаем поля форм Django{% endblock header %}
+{% block content %}
+<div class="container-fluid text-start my-2 border border-3">
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <table>
+            {{ form }}
+        </table>
+        <input type="submit" value="Отправить">
+    </form>
+</div>
+{% endblock content %}

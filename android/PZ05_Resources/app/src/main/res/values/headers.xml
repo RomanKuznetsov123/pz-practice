@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="header_title">Заголовок из headers.xml</string>
+    <string name="header_subtitle">Ресурсы можно хранить в отдельных файлах</string>
+</resources>

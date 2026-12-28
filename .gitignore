@@ -1,0 +1,42 @@
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+db.sqlite3
+staticfiles/
+*.log
+*.bak
+
+# --- IDE & editor files ---
+.idea/
+.vs/
+.vscode/
+*.iml
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.project
+.classpath
+.settings/
+
+# --- Build artifacts ---
+bin/
+obj/
+build/
+.gradle/
+out/
+target/
+*.apk
+*.aab
+
+# --- Local environment & OS ---
+local.properties
+.env
+.env.*
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+Desktop.ini

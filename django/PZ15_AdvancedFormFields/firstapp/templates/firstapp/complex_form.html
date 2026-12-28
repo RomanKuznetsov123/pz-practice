@@ -1,0 +1,15 @@
+{% extends "firstapp/base.html" %}
+{% block title %}Сложные поля{% endblock title %}
+{% block header %}Встроенные классы для сложных полей{% endblock header %}
+{% block content %}
+<div class="container-fluid text-start my-2 border border-3">
+    <h5>ComboField, MultiValueField, SplitDateTimeField</h5>
+    <form method="POST">
+        {% csrf_token %}
+        <table>
+            {{ form.as_table }}
+        </table>
+        <input type="submit" value="Отправить">
+    </form>
+</div>
+{% endblock content %}

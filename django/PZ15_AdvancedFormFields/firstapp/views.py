@@ -1,0 +1,36 @@
+from django.http import HttpResponse
+from django.shortcuts import render
+from .forms import UserForm, ComplexForm
+
+
+# Create your views here.
+
+def index(request):
+    my_text = 'Изучаем формы Django'
+    context = {'my_text': my_text}
+    return render(request, "firstapp/index.html", context)
+
+
+def about(request):
+    return render(request, "firstapp/about.html")
+
+
+def contact(request):
+    return render(request, "firstapp/contact.html")
+
+
+def my_form(request):
+    userform = UserForm()
+    if request.method == "POST":
+        userform = UserForm(request.POST)
+        if userform.is_valid():
+            name = userform.cleaned_data["name"]
+            return HttpResponse(
+                "<h2>Имя введено корректно – {0}</h2>".format(name))
+
+    return render(request, "firstapp/my_form.html", {"form": userform})
+
+
+def complex_form(request):
+    form = ComplexForm()
+    return render(request, "firstapp/complex_form.html", {"form": form})

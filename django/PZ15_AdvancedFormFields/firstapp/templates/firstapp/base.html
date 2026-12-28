@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Формы{% endblock title %}</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+</head>
+<body>
+<h1>{% block header %}{% endblock header %}</h1>
+<p>
+    <a href="/">Главная</a> |
+    <a href="/about/">О сайте</a> |
+    <a href="/contact/">Контакты</a> |
+    <a href="/my_form/">Форма</a> |
+    <a href="/complex/">Сложные поля</a>
+</p>
+<hr>
+{% block content %}{% endblock content %}
+</body>
+</html>
